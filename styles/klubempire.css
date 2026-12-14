@@ -1,0 +1,411 @@
+/***** FONT *****/
+h1,
+h2,
+h3,
+p,
+li,
+a,
+label {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+/*********** HERO *********/
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.hero img {
+  width: 100%;
+  height: 650px;
+
+  object-fit: cover;
+}
+.hero img,
+.hero_titel,
+.hero_knap {
+  grid-area: 1 / 1;
+}
+.hero_titel {
+  justify-self: end;
+  align-self: start;
+  padding: 80px 5% 0 0;
+  color: white;
+}
+.hero_titel h1 {
+  font-size: 55px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+.hero_titel p {
+  font-size: 20px;
+  margin-top: -35px;
+  margin-left: 4px;
+}
+.hero_knap {
+  justify-self: start;
+  align-self: end;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 0 0 24px 5%;
+}
+
+.hero_knap a {
+  color: white;
+  text-decoration: none;
+  border: 1px solid #e9719f;
+  padding: 8px 18px;
+}
+.hero_knap p {
+  color: white;
+}
+
+/******** FORDELE **********/
+.fordele {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding: 40px 5%;
+  background-color: #e3dfcd;
+}
+.fordele_titel {
+  grid-column: 1 / -1;
+}
+.fordele_titel h2 {
+  font-weight: 400;
+  font-size: 3rem;
+}
+.fordele_titel h2:last-child {
+  color: #feab43;
+  margin-left: 50px;
+  font-size: 4rem;
+  margin-top: -30px;
+}
+.fordele_liste {
+  display: grid;
+  gap: 10px;
+}
+
+.fordele_liste h3 {
+  color: #feab43;
+  font-weight: 400;
+  font-size: 2rem;
+  margin-top: -44px;
+}
+
+.fordele_liste ul {
+  list-style: none;
+  display: grid;
+  align-items: start;
+  margin-left: 10px;
+  margin-top: -100px;
+  color: #470000;
+}
+
+.fordele_liste li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 35px 0;
+  border-bottom: 1px solid #feab43;
+  text-transform: uppercase;
+  font-size: 1.3rem;
+  align-items: center;
+}
+
+.fordele_liste a {
+  justify-self: center;
+  margin-top: 20px;
+  color: #feab43;
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+.fordele_sal img {
+  width: 700px;
+  height: 500px;
+  display: block;
+  margin-top: -48px;
+}
+/************ MEDLEM **************/
+.login {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 20px 5%;
+  background: #12233d;
+  color: white;
+  text-transform: uppercase;
+}
+
+.login a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 2px solid #f0b155;
+  padding: 10px 70px;
+}
+/******** EMPIRE **********/
+.empire img {
+  width: 100%;
+  height: 200px;
+  display: block;
+}
+/********** BLANKET *******/
+
+.tilmeld {
+  display: grid;
+  place-items: center;
+  padding: 100px 5%;
+  background: #ff6bad;
+}
+
+.tilmeld_kort {
+  display: grid;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px 45px;
+  background: #09263b;
+  border: 1px solid white;
+  color: white;
+  font-size: 25px;
+}
+.tilmeld_kort h3:first-child {
+  color: #ff6bad;
+}
+h3 {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.mere {
+  padding-left: 40px;
+  margin-top: -42px;
+}
+
+fieldset {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid white;
+}
+
+.navne {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+fieldset div {
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-size: 1.4rem;
+}
+input[type="text"],
+input[type="email"] {
+  padding: 8px;
+}
+
+.check {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 10px;
+  align-items: center;
+  font-size: 1rem;
+}
+
+/* Knap */
+.bliv_medlem {
+  justify-self: center;
+  width: 60%;
+  padding: 15px;
+  background: #ff6bad;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+}
+
+/************ RULLEMENU ************/
+.spoergsmaal {
+  display: grid;
+  background: #09263b;
+  color: white;
+}
+
+.spoergsmaal details {
+  border-bottom: 1px solid white;
+}
+
+.spoergsmaal details:last-child {
+  border-bottom: 0;
+}
+
+.spoergsmaal summary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 30px 5%;
+  font-size: 1.4rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.spoergsmaal summary::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-right: 2px solid white;
+  border-bottom: 2px solid white;
+  transform: rotate(45deg);
+}
+
+.spoergsmaal details[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.spoergsmaal p {
+  padding: 0 5% 30px;
+  line-height: 1.6;
+}
+.spoergsmaal ul {
+  display: grid;
+  gap: 12px;
+  padding: 0 5% 30px calc(5% + 20px);
+  line-height: 1.6;
+}
+
+.spoergsmaal li::marker {
+  color: #ff6bad;
+}
+
+/********** FOOTER **********/
+footer {
+  background-color: #470000;
+}
+
+/************ MOBIL ************/
+@media (max-width: 700px) {
+  /* ---------- Hero ---------- */
+  .hero img {
+    height: 240px;
+  }
+
+  .hero_titel {
+    padding: 15px 5% 0 0;
+  }
+
+  .hero_titel h1 {
+    font-size: 28px;
+  }
+
+  .hero_titel p {
+    font-size: 12px;
+    margin-top: -11px;
+  }
+
+  /* Knap og tekst står stadig ved siden af hinanden */
+  .hero_knap {
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    padding: 0 5% 12px;
+    font-size: 11px;
+  }
+
+  .hero_knap a {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+
+  /* ---------- Fordele ---------- */
+  .fordele {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 24px 5%;
+  }
+
+  /* SAL-skiltet skjules på mobil */
+  .fordele_sal,
+  .fordele_sal img {
+    display: none;
+  }
+
+  .fordele_titel h2 {
+    font-size: 1.6rem;
+  }
+
+  .fordele_titel h2:last-child {
+    font-size: 2.2rem;
+    margin: -15px 0 0 30px;
+  }
+
+  .fordele_liste h3 {
+    font-size: 1.4rem;
+    margin-top: 30px;
+  }
+
+  .fordele_liste ul {
+    margin: 0 0 0 10px;
+  }
+
+  .fordele_liste li {
+    padding: 18px 0;
+    font-size: 0.9rem;
+  }
+
+  /* ---------- Login: tekst og knap ved siden af hinanden ---------- */
+  .login {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    font-size: 0.8rem;
+  }
+
+  .login a {
+    padding: 8px 20px;
+  }
+
+  /* ---------- Empire-logo ---------- */
+  .empire img {
+    height: auto;
+  }
+
+  /* ---------- Tilmelding ---------- */
+  .tilmeld {
+    padding: 40px 5%;
+  }
+
+  .tilmeld_kort {
+    padding: 20px;
+    font-size: 16px;
+  }
+
+  .tilmeld_kort h3 {
+    font-size: 1.5rem;
+  }
+
+  /* Fornavn og efternavn under hinanden */
+  .navne {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  label {
+    font-size: 1.2rem;
+  }
+
+  .bliv_medlem {
+    width: 70%;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Medlemsvilkår og FAQ ---------- */
+  .spoergsmaal summary {
+    font-size: 1rem;
+    padding: 18px 5%;
+  }
+}
