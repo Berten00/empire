@@ -1,16 +1,871 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 
 <head>
-    <meta name="robots" content="noindex">
     <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Event</title>
+
+    <title>Events | Empire Bio</title>
+
     <link rel="stylesheet" href="/styles/mutual_styles.css">
     <link rel="stylesheet" href="/styles/event.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
+    <main>
+
+        <!-- HERO -->
+        <section class="event-hero">
+            <img src="./imgs/event_imgs/hero-img.webp" alt="">
+            <div class="hero-content">
+                <h1>Events</h1>
+                <p>Særvisninger, talks, festivaler og andre arrangementer i Empire</p>
+            </div>
+        </section>
+
+
+        <!-- KOMMENDE EVENTS -->
+        <section class="event-section upcoming-events">
+            <h2>Kommende events</h2>
+            <div class="event-carousel">
+
+                <div class="event-track">
+                    <button class="event-card card-orange" popovertarget="dune-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/dune.webp" alt="Dune del 3">
+
+                        <span class="card-content">
+                            <span class="event-date">Tor 15. dec - 20:00</span>
+                            <span class="card-title">Forpremiere: Dune del 3</span>
+                            <span class="card-description">
+                                Oplev tredje kapitel af Denis Villeneuves episke fortælling før alle andre.
+                            </span>
+                        </span>
+                    </button>
+
+                    <div class="event-popover card-orange" id="dune-popover" popover role="dialog"
+                        aria-labelledby="dune-title">
+                        <button class="popover-close" popovertarget="dune-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/dune-popover.webp"
+                            alt="Dune del 3">
+                        <div class="popover-content">
+                            <h2 id="dune-title">Forpremiere: Dune del 3</h2>
+                            <p class="popover-description">
+                                Kom med til en eksklusiv forpremiere i Empire Bio, hvor du kan opleve tredje kapitel af
+                                Denis
+                                Villeneuves Dune-univers
+                                før den officielle biografpremiere.
+
+                                Vi vender tilbage til Arrakis, hvor Paul Atreides står over for nye konflikter og
+                                skæbnesvangre
+                                beslutninger. Glæd dig
+                                til en aften med spektakulære billeder, et medrivende lydunivers og en storslået
+                                filmoplevelse på
+                                det store lærred
+                                sammen med andre filmentusiaster.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    15. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    20:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- PITCHBLACK PLAYBACK -->
+                    <button class="event-card card-lime" popovertarget="pitchblack-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/pitchplayback.webp" alt="Pitchblack Playback">
+                        <span class="card-content">
+                            <span class="event-date">Man 14. dec - 20:00</span>
+                            <span class="card-title">Pitchblack Playback</span>
+                            <span class="card-description">
+                                Oplev musikken i komplet mørke, hvor hver
+                                eneste lyd og detalje får plads til at udfolde sig.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- PITCHBLACK PLAYBACK POPOVER -->
+                    <div class="event-popover card-lime" id="pitchblack-popover" popover role="dialog"
+                        aria-labelledby="pitchblack-title">
+                        <button class="popover-close" popovertarget="pitchblack-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/pictch-popover.webp"
+                            alt="Pitchblack Playback">
+                        <div class="popover-content">
+                            <h2 id="pitchblack-title">Pitchblack Playback</h2>
+                            <p class="popover-description">
+                                Oplev musikken på en helt ny måde, når Empire Bio
+                                inviterer til Pitchblack Playback. I komplet mørke
+                                og uden visuelle forstyrrelser lytter vi til et
+                                album fra start til slut gennem biografens
+                                lydsystem. Giv dig selv tid til at fordybe dig
+                                i musikken, opleve nye detaljer og nyde en
+                                anderledes og intens lytteoplevelse.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    14. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    20:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- LIND & LAHME BOGKLUB -->
+                    <button class="event-card card-red" popovertarget="lind-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/lind.webp" alt="Lind og Lahme Bogklub">
+                        <span class="card-content">
+                            <span class="event-date">Tor 16. dec - 19:00</span>
+                            <span class="card-title">Lind &amp; Lahme Bogklub</span>
+                            <span class="card-description">
+                                Oplev litteraturens tegn med inspirerende
+                                samtaler, læseglæde og fællesskab.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- LIND & LAHME BOGKLUB POPOVER -->
+                    <div class="event-popover card-red" id="lind-popover" popover role="dialog"
+                        aria-labelledby="lind-title">
+                        <button class="popover-close" popovertarget="lind-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/lind-popover.webp"
+                            alt="Lind og Lahme Bogklub">
+                        <div class="popover-content">
+                            <h2 id="lind-title">Lind &amp; Lahme Bogklub</h2>
+                            <p class="popover-description">
+                                Kom med til en aften i litteraturens tegn,
+                                når Lind &amp; Lahme inviterer til bogklub
+                                i Empire Bio. Her dykker vi ned i litteraturens
+                                univers gennem inspirerende samtaler,
+                                personlige perspektiver og refleksioner.
+                                Glæd dig til en hyggelig aften i selskab med
+                                andre litteraturinteresserede, hvor læseglæde,
+                                nysgerrighed og fællesskab er i centrum.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    16. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    19:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- DIE HARD CARD -->
+                    <button class="event-card card-red" popovertarget="diehard-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/die-hard.webp" alt="Die Hard">
+                        <span class="card-content">
+                            <span class="event-date">Man 21. dec - 20:00</span>
+                            <span class="card-title">Die Hard - Julevisning</span>
+                            <span class="card-description">
+                                Spark julen i gang med Bruce Willis og den kultdyrkede juleklassiker på det store
+                                lærred.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- DIE HARD POPOVER -->
+                    <div class="event-popover card-red" id="diehard-popover" popover role="dialog"
+                        aria-labelledby="diehard-title">
+                        <button class="popover-close" popovertarget="diehard-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/die-hard-popover.webp"
+                            alt="Die Hard">
+                        <div class="popover-content">
+                            <h2 id="diehard-title">Die Hard - Julevisning</h2>
+                            <p class="popover-description">
+                                Kom i julestemning på en lidt anderledes måde, når Empire Bio traditionen tro viser den
+                                kultdyrkede
+                                juleklassiker Die Hard. Følg Bruce Willis som politimanden John McClane, der må redde
+                                sin kone og en gruppe
+                                gidsler under en julefest i Nakatomi Tower. Glæd dig til en aften med action, ikoniske
+                                replikker og ægte
+                                julenostalgi på det store lærred.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    21. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    20:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- FLEABAG CARD -->
+                    <button class="event-card card-pink" popovertarget="fleabag-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/fleabag.webp" alt="Fleabag">
+                        <span class="card-content">
+                            <span class="event-date">Søn 27. dec - 17:30</span>
+                            <span class="card-title">Gensyn: Fleabag</span>
+                            <span class="card-description">
+                                Oplev Phoebe Waller-Bridges prisvindende one-woman-show, der inspirerede BBC's hitserie.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- FLEABAG POPOVER -->
+                    <div class="event-popover card-pink" id="fleabag-popover" popover role="dialog"
+                        aria-labelledby="fleabag-title">
+                        <button class="popover-close" popovertarget="fleabag-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/fleabag-popover.webp"
+                            alt="Fleabag">
+                        <div class="popover-content">
+                            <h2 id="fleabag-title">Gensyn: Fleabag</h2>
+                            <p class="popover-description">
+                                Oplev Phoebe Waller-Bridge i det prisvindende one-woman-show, der dannede grundlag for
+                                BBC's populære
+                                tv-serie. Forestillingen følger en kvinde, der med skarp humor og brutal ærlighed
+                                navigerer i komplicerede
+                                relationer, personlige kriser og en café på randen af konkurs. Glæd dig til en
+                                underholdende og
+                                tankevækkende teateroplevelse på det store lærred i Empire Bio.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    27. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    17:30
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- ET SÆRLIGT TALENT CARD -->
+                    <button class="event-card card-blue" popovertarget="talent-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/saerligt-talent.webp" alt="Et særligt talent">
+                        <span class="card-content">
+                            <span class="event-date">Ons 16. dec - 19:00</span>
+                            <span class="card-title">Film &amp; Talk: Et særligt talent</span>
+                            <span class="card-description">
+                                Oplev en særlig filmvisning med en inspirerende samtale med forfatter Lone Theils.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- ET SÆRLIGT TALENT POPOVER -->
+                    <div class="event-popover card-blue" id="talent-popover" popover role="dialog"
+                        aria-labelledby="talent-title">
+                        <button class="popover-close" popovertarget="talent-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/saerligt-talent-popover.webp"
+                            alt="Et særligt talent">
+                        <div class="popover-content">
+                            <h2 id="talent-title">Film &amp; Talk: Et særligt talent</h2>
+                            <p class="popover-description">
+                                Kom med til en særlig aften i Empire Bio, hvor film og samtale mødes. Vi viser Et
+                                særligt talent i
+                                forbindelse med en talk med forfatter Lone Theils. Her får du mulighed for at opleve
+                                filmen i en større
+                                sammenhæng og få nye perspektiver på dens fortælling og tematikker. En aften for dig,
+                                der ønsker mere end
+                                den traditionelle biografoplevelse.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    16. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    19:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- ANN LINDS FILMKLUB CARD -->
+                    <button class="event-card card-lime" popovertarget="filmklub-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/lind-film.webp" alt="Ann Linds Filmklub">
+                        <span class="card-content">
+                            <span class="event-date">Tir 15. dec. - 20:00</span>
+                            <span class="card-title">Ann Linds Filmklub</span>
+                            <span class="card-description">
+                                Gå på opdagelse i filmens verden med udvalgte film og inspirerende introduktioner.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- ANN LINDS FILMKLUB POPOVER -->
+                    <div class="event-popover card-lime" id="filmklub-popover" popover role="dialog"
+                        aria-labelledby="filmklub-title">
+                        <button class="popover-close" popovertarget="filmklub-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/lind-film-popover.webp"
+                            alt="Ann Linds Filmklub">
+                        <div class="popover-content">
+                            <h2 id="filmklub-title">Ann Linds Filmklub</h2>
+                            <p class="popover-description">
+                                Dyk ned i filmens univers, når Ann Lind inviterer til filmklub i Empire Bio. Her kan du
+                                opleve særligt
+                                udvalgte film med introduktioner, der giver nye perspektiver på filmens fortælling,
+                                tematikker og filmiske
+                                virkemidler. Filmklubben er for alle, der elsker film og ønsker at fordybe sig i
+                                biografoplevelsen sammen
+                                med andre filminteresserede.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    15. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    20:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- BABYBIO CARD -->
+                    <button class="event-card card-blue" popovertarget="babybio-popover" type="button"
+                        id="babybio-card">
+                        <img src="./imgs/event_imgs/kommende events/babybio.webp" alt="Babybio">
+                        <span class="card-content">
+                            <span class="event-date">Ons 16. dec. - 12:00</span>
+                            <span class="card-title">Babybio</span>
+                            <span class="card-description">
+                                Nyd en hyggelig biografoplevelse med dæmpet lyd og plads til de små.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- BABYBIO POPOVER -->
+                    <div class="event-popover card-blue" id="babybio-popover" popover role="dialog"
+                        aria-labelledby="babybio-title">
+                        <button class="popover-close" popovertarget="babybio-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/babybio-popover.webp"
+                            alt="Babybio">
+                        <div class="popover-content">
+                            <h2 id="babybio-title">Babybio</h2>
+                            <p class="popover-description">
+                                Tag din baby med i biografen, når Empire Bio inviterer til Babybio. Her kan du nyde en
+                                god film i afslappede
+                                og trygge omgivelser med dæmpet lyd og plads til de små. Der er forståelse for gråd,
+                                amning og behovet for
+                                en pause undervejs. En oplagt mulighed for at komme ud af hjemmet og nyde en hyggelig
+                                biografoplevelse
+                                sammen med andre nybagte forældre.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    16. december
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/ur-ikon.webp" alt="">
+                                    12:00
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+
+                    <!-- EMPIRE FILMQUIZ CARD -->
+                    <button class="event-card card-orange" popovertarget="filmquiz-popover" type="button">
+                        <img src="./imgs/event_imgs/kommende events/quiz.webp" alt="Empire Filmquiz">
+                        <span class="card-content">
+                            <span class="event-date">DATOER KOMMER SNART</span>
+                            <span class="card-title">Empire Filmquiz</span>
+                            <span class="card-description">
+                                Test din filmviden med spørgsmål om ikoniske filmscener, instruktører og filmklassikere.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- EMPIRE FILMQUIZ POPOVER -->
+                    <div class="event-popover card-orange" id="filmquiz-popover" popover role="dialog"
+                        aria-labelledby="filmquiz-title">
+                        <button class="popover-close" popovertarget="filmquiz-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/kommende events/quiz-popover.webp"
+                            alt="Empire Filmquiz">
+                        <div class="popover-content">
+                            <h2 id="filmquiz-title">Empire Filmquiz</h2>
+                            <p class="popover-description">
+                                Saml dine venner og test jeres filmviden, når Empire Bio inviterer til en aften i
+                                filmens tegn. Quizzen
+                                byder på spørgsmål om alt fra ikoniske filmklassikere og kendte instruktører til
+                                soundtracks og
+                                uforglemmelige filmscener. Uanset om du er dedikeret filmnørd eller bare elsker en god
+                                film, er der plads
+                                til dig. Glæd dig til en hyggelig aften med konkurrence, grin og filmfællesskab.
+                            </p>
+                            <div class="popover-info">
+                                <span>
+                                    <img src="./imgs/event_imgs/kalender-ikon.webp" alt="">
+                                    DATOER KOMMER SNART
+                                </span>
+                                <span>
+                                    <img src="./imgs/event_imgs/lokation-ikon.webp" alt="">
+                                    Empire Bio
+                                </span>
+                            </div>
+                            <a href="#" class="ticket-button">Køb billet</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-prev" type="button" aria-label="Forrige event">
+                        &#8592;
+                    </button>
+                    <div class="carousel-dots">
+                        <button class="dot active" type="button" aria-label="Vis event 1"></button>
+                        <button class="dot" type="button" aria-label="Vis event 2"></button>
+                        <button class="dot" type="button" aria-label="Vis event 3"></button>
+                    </div>
+                    <button class="carousel-next" type="button" aria-label="Næste event">
+                        &#8594;
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TIDLIGERE EVENTS -->
+        <section class="event-section previous-events">
+            <h2>Tidligere events</h2>
+            <div class="event-carousel">
+                <div class="event-track">
+
+                    <!-- MIX CPH - FILMFESTIVAL -->
+                    <button class="event-card card-blue" popovertarget="mixcph-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/mixcph.webp" alt="MIX CPH Filmfestival">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">MIX CPH - Filmfestival</span>
+                            <span class="card-description">
+                                En fejring af queerfilm, mangfoldighed og
+                                fortællinger fra hele verden.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- MIX CPH POPOVER -->
+                    <div class="event-popover card-blue" id="mixcph-popover" popover role="dialog"
+                        aria-labelledby="mixcph-title">
+                        <button class="popover-close" popovertarget="mixcph-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/mix-popover.webp"
+                            alt="MIX CPH Filmfestival">
+                        <div class="popover-content">
+                            <h2 id="mixcph-title">MIX CPH - Filmfestival</h2>
+                            <p class="popover-description">
+                                MIX CPH inviterer til en fejring af queerfilm,
+                                mangfoldighed og fællesskab i Empire Bio.
+                                Festivalen sætter fokus på LGBTQ+ fortællinger
+                                fra hele verden og giver plads til nye
+                                perspektiver, identiteter og livserfaringer.
+                                Gennem filmkunsten skabes et rum for
+                                refleksion, dialog og fælles filmoplevelser.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- DON'T FEAR THE WEIRD -->
+                    <button class="event-card card-pink" popovertarget="dontfear-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/dontfear.webp" alt="Don't Fear the Weird">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">Don't Fear the Weird</span>
+                            <span class="card-description">
+                                En fejring af det anderledes, det skæve
+                                og det uventede inden for filmens verden.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- DON'T FEAR THE WEIRD POPOVER -->
+                    <div class="event-popover card-pink" id="dontfear-popover" popover role="dialog"
+                        aria-labelledby="dontfear-title">
+                        <button class="popover-close" popovertarget="dontfear-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/dont-fear-popover.webp"
+                            alt="Don't Fear the Weird">
+                        <div class="popover-content">
+                            <h2 id="dontfear-title">Don't Fear the Weird</h2>
+                            <p class="popover-description">
+                                Don't Fear the Weird inviterer dig ind i
+                                filmens mere utraditionelle univers, hvor
+                                det skæve, eksperimenterende og uventede
+                                er i centrum. Arrangementet sætter fokus
+                                på fortællinger, der udfordrer konventionerne
+                                og giver plads til anderledes filmoplevelser.
+                                En aften for nysgerrige filmelskere, der
+                                ønsker at opleve noget ud over det sædvanlige.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CPH SHORT FILM FESTIVAL -->
+                    <button class="event-card card-blue" popovertarget="shortfilm-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/shortfilm.webp"
+                            alt="Copenhagen Short Film Festival">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">CPH Short Film Festival</span>
+                            <span class="card-description">
+                                Oplev kortfilm fra hele verden med unikke
+                                fortællinger og nye perspektiver.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- CPH SHORT FILM FESTIVAL POPOVER -->
+                    <div class="event-popover card-blue" id="shortfilm-popover" popover role="dialog"
+                        aria-labelledby="shortfilm-title">
+                        <button class="popover-close" popovertarget="shortfilm-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/shortfilm-popover.webp"
+                            alt="Copenhagen Short Film Festival">
+                        <div class="popover-content">
+                            <h2 id="shortfilm-title">CPH Short Film Festival</h2>
+                            <p class="popover-description">
+                                Copenhagen Short Film Festival sætter fokus
+                                på kortfilmens mange muligheder og præsenterer
+                                fortællinger fra hele verden. Oplev et varieret
+                                udvalg af kortfilm, der udforsker forskellige
+                                genrer, kulturer og kunstneriske udtryk.
+                                Festivalen giver plads til nye filmskabere
+                                og kreative perspektiver, der udfordrer
+                                den traditionelle filmoplevelse.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ROXETTE CARD -->
+                    <button class="event-card card-pink" popovertarget="roxette-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/roxette.webp" alt="Roxette særvisning">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">Roxette – særvisning</span>
+                            <span class="card-description">
+                                En aften i musikkens tegn med Roxette, vinylplader og fællesskab.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- ROXETTE POPOVER -->
+                    <div class="event-popover card-pink" id="roxette-popover" popover role="dialog"
+                        aria-labelledby="roxette-title">
+                        <button class="popover-close" popovertarget="roxette-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/roxette-popover.webp"
+                            alt="Roxette event i Empire Bio">
+                        <div class="popover-content">
+                            <h2 id="roxette-title">Roxette – særvisning</h2>
+                            <p class="popover-description">
+                                Empire Bio dannede ramme om en særlig aften dedikeret til den svenske popduo Roxette.
+                                Musik og
+                                biografoplevelser blev forenet, mens fans kunne samles om deres fælles interesse for
+                                duoen. I foyeren var
+                                der drinks, vinylplader og merchandise, som var med til at skabe en hyggelig og
+                                nostalgisk stemning omkring
+                                særvisningen.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- BLODIG WEEKEND CARD -->
+                    <button class="event-card card-red" popovertarget="blodig-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/blodig.webp" alt="Blodig Weekend">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">Blodig Weekend</span>
+                            <span class="card-description">
+                                En filmfestival dedikeret til gys, spænding og mørke filmoplevelser.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- BLODIG WEEKEND POPOVER -->
+                    <div class="event-popover card-red" id="blodig-popover" popover role="dialog"
+                        aria-labelledby="blodig-title">
+                        <button class="popover-close" popovertarget="blodig-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/blodig-popover.webp"
+                            alt="Blodig Weekend">
+                        <div class="popover-content">
+                            <h2 id="blodig-title">Blodig Weekend</h2>
+                            <p class="popover-description">
+                                Blodig Weekend er en filmfestival dedikeret til horror, thrillere
+                                og genrefilm. Festivalen samler filmentusiaster omkring
+                                uhyggelige fortællinger, intense filmoplevelser og kærligheden
+                                til filmens mørkere universer. Et arrangement for alle,
+                                der elsker spænding og et godt gys på det store lærred.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FINDING EMILY CARD -->
+                    <button class="event-card card-blue" popovertarget="emily-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/finding-emily.webp" alt="Finding Emily">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">Finding Emily &amp; Talk</span>
+                            <span class="card-description">
+                                En særlig filmoplevelse kombineret med en samtale med Anna Lin.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- FINDING EMILY POPOVER -->
+                    <div class="event-popover card-blue" id="emily-popover" popover role="dialog"
+                        aria-labelledby="emily-title">
+                        <button class="popover-close" popovertarget="emily-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/finding-emily-popover.webp"
+                            alt="Finding Emily">
+                        <div class="popover-content">
+                            <h2 id="emily-title">Finding Emily &amp; Talk</h2>
+                            <p class="popover-description">
+                                Empire Bio inviterede til en særlig visning af Finding Emily
+                                kombineret med en talk med Anna Lin. Arrangementet satte
+                                fokus på filmoplevelsen og gav publikum mulighed for at
+                                reflektere over filmens fortælling og temaer.
+                                En aften, hvor film og samtale gik hånd i hånd.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- BROHR CARD -->
+                    <button class="event-card card-orange" popovertarget="brohr-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/bror.webp" alt="BROHR">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">BROHR &amp; Q&amp;A</span>
+                            <span class="card-description">
+                                En særlig filmvisning med en efterfølgende samtale med Gigis.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- BROHR POPOVER -->
+                    <div class="event-popover card-orange" id="brohr-popover" popover role="dialog"
+                        aria-labelledby="brohr-title">
+                        <button class="popover-close" popovertarget="brohr-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/bror-popover.webp"
+                            alt="BROHR">
+                        <div class="popover-content">
+                            <h2 id="brohr-title">BROHR &amp; Q&amp;A</h2>
+                            <p class="popover-description">
+                                Empire Bio bød indenfor til en særlig visning af BROHR
+                                med en efterfølgende Q&amp;A med Gigis. Publikum fik
+                                mulighed for at stille spørgsmål og komme tættere på
+                                fortællingen og tankerne bag filmen. En aften med
+                                filmoplevelser, personlige perspektiver og spændende samtaler.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- GENERATION FILMFESTIVAL CARD -->
+                    <button class="event-card card-pink" popovertarget="generation-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/generation.webp" alt="Generation Filmfestival">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">Generation Filmfestival</span>
+                            <span class="card-description">
+                                En fejring af nye filmtalenter, kreative fortællinger og fremtidens filmkunst.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- GENERATION FILMFESTIVAL POPOVER -->
+                    <div class="event-popover card-pink" id="generation-popover" popover role="dialog"
+                        aria-labelledby="generation-title">
+                        <button class="popover-close" popovertarget="generation-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/generation-popover.webp"
+                            alt="Generation Filmfestival">
+                        <div class="popover-content">
+                            <h2 id="generation-title">Generation Filmfestival</h2>
+                            <p class="popover-description">
+                                Generation Filmfestival satte fokus på en ny generation
+                                af filmskabere fra Den Danske Filmskole. Festivalen
+                                gav publikum mulighed for at opleve nye fortællinger,
+                                kreative udtryk og forskellige perspektiver på det
+                                store lærred. En fejring af filmkunsten og de talenter,
+                                der skal forme fremtidens filmbranche.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- GAZE CARD -->
+                    <button class="event-card card-lime" popovertarget="gaze-popover" type="button">
+                        <img src="./imgs/event_imgs/tidligere events/gaze.webp" alt="GAZE An Invitation to Listen">
+                        <span class="card-content">
+                            <span class="event-date">Tidligere event</span>
+                            <span class="card-title">GAZE – An Invitation to Listen</span>
+                            <span class="card-description">
+                                En sanselig oplevelse, hvor musik, lydkunst og fordybelse mødes.
+                            </span>
+                        </span>
+                    </button>
+
+                    <!-- GAZE POPOVER -->
+                    <div class="event-popover card-lime" id="gaze-popover" popover role="dialog"
+                        aria-labelledby="gaze-title">
+                        <button class="popover-close" popovertarget="gaze-popover" popovertargetaction="hide"
+                            aria-label="Luk" type="button">
+                            &times;
+                        </button>
+                        <img class="popover-image" src="./imgs/event_imgs/tidligere events/gaze-popover.webp"
+                            alt="GAZE An Invitation to Listen">
+                        <div class="popover-content">
+                            <h2 id="gaze-title">GAZE – An Invitation to Listen</h2>
+                            <p class="popover-description">
+                                GAZE inviterede publikum til en anderledes oplevelse
+                                i biografens sal, hvor lyden var i centrum.
+                                Gennem musik, lydkunst og liveoptrædener blev der
+                                skabt et rum for nærvær og fordybelse.
+                                Arrangementet udforskede biografen som et sted,
+                                hvor man ikke blot ser, men også lytter og sanser.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-prev" type="button" aria-label="Forrige event">
+                        &#8592;
+                    </button>
+                    <div class="carousel-dots">
+                        <button class="dot active" type="button" aria-label="Vis event 1"></button>
+                        <button class="dot" type="button" aria-label="Vis event 2"></button>
+                        <button class="dot" type="button" aria-label="Vis event 3"></button>
+                    </div>
+                    <button class="carousel-next" type="button" aria-label="Næste event">
+                        &#8594;
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKAB DIT EGET EVENT -->
+        <section class="create-event">
+            <a href="#" class="create-event-card">
+                <h2>Skab dit<br>Eget event</h2>
+                <div class="create-event-text">
+                    <p>
+                        Har du en film, en festival eller et særligt
+                        arrangement, du vil vise i biografen?
+                        Så kan du leje biografens lokaler og skabe
+                        din egen visning.
+                    </p>
+                </div>
+                <div class="create-event-image">
+                    <img src="./imgs/event_imgs/biograf.prproj.webp" alt="Biografsalen i Empire Bio">
+                </div>
+            </a>
+        </section>
+
+    </main>
     <script src="./java/event.js"></script>
 </body>
 
