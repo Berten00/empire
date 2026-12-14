@@ -1,0 +1,35 @@
+/* FOOTER */
+footer {
+  background: var(--bordeaux);
+  color: var(--hvid);
+  padding: 50px;
+  display: grid;
+  gap: 30px;
+  align-items: start;
+}
+
+.footer-nyhedsbrev,
+.footer-info,
+.footer-adresse {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+
+footer a {
+  color: var(--hvid);
+}
+
+footer .knap {
+  border-color: var(--hvid);
+  color: var(--hvid);
+}
+
+/* FOOTER – DESKTOP */
+@media (min-width: 800px) {
+  footer {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    justify-items: center;
+  }
+}
