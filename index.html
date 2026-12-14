@@ -1,16 +1,207 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 
 <head>
     <meta name="robots" content="noindex">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Forside</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/styles/mutual_styles.css">
     <link rel="stylesheet" href="/styles/index.css">
 </head>
 
 <body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img class="logo-billede" src="./img-forside/logo-empire.png" alt="Logo">
+            </a>
+        </div>
+        <button class="burger-menu" aria-label="Åbn menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">FILM</a></li>
+                <li><a href="cafe.html">CAFÉ & KIOSK</a></li>
+                <li><a href="klubempire.html">KLUB EMPIRE</a></li>
+                <li><a href="event.html">EVENTS</a></li>
+                <li>
+                    <a href="#" class="nav-icon-søg">
+                        <img src="./img-forside/søg.png" alt="Søg">
+                        SØG
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-icon-login">
+                        <img src="./img-forside/login.png" alt="Login">
+                        LOGIN
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- Slide 1: Cineville -->
+            <div class="slide active">
+                <img src="./img-forside/cineville.webp" alt="Cineville">
+                <div class="slide-tekst">
+                    <h1>CINEVILLE ER KOMMET<br>TIL EMPIRE</h1>
+                    <a href="#" class="hero-knap">
+                        Læs mere om medlemskab
+                    </a>
+                </div>
+            </div>
+
+            <!-- Slide 2: Cute -->
+            <div class="slide">
+                <img src="./img-forside/cute.webp" alt="Filmen Cute">
+                <div class="slide-tekst">
+                    <p>26. november - 11. december</p>
+                    <h1>“CUTE”</h1>
+                    <a href="film.html" class="hero-knap">
+                        Køb billetter
+                    </a>
+                </div>
+            </div>
+
+            <!-- Slide 1: Café og kiosk -->
+            <div class="slide">
+                <img src="./img-forside/kiosk.webp" alt="Café og kiosk">
+                <div class="slide-tekst">
+                    <h1>CAFÉ OG KIOSK</h1>
+                    <a href="cafe.html" class="hero-knap">
+                        Læs mere om udvalget
+                    </a>
+                </div>
+            </div>
+            <button class="hero-pil forrige" aria-label="Forrige billede">&#10094;</button>
+            <button class="hero-pil naeste" aria-label="Næste billede">&#10095;</button>
+        </section>
+
+        <section class="aktuelle-film">
+            <div class="film-overskrift">
+                <h2>BILLETTER TIL AKTUELLE FILM</h2>
+                <a href="#" class="kalender-knap">
+                    Se kalender
+                </a>
+            </div>
+
+            <div class="film-container">
+
+                <!-- Film 1 -->
+                <div class="film-kort">
+                    <img src="./img-forside/wildwood.webp" alt="Wildwood filmplakat">
+                    <div class="film-info">
+                        <h3>WILDWOOD</h3>
+                        <div class="film-tider">
+                            <p>16:30</p>
+                            <a href="#" class="billet-knap">Billetter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Film 2 -->
+                <div class="film-kort">
+                    <img src="./img-forside/cuteplakat.webp" alt="Cute filmplakat">
+                    <div class="film-info">
+                        <h3>CUTE</h3>
+                        <div class="film-tider">
+                            <p>19:30&nbsp;&nbsp;22:15</p>
+                            <a href="#" class="billet-knap">Billetter</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Film 3 -->
+                <div class="film-kort">
+                    <img src="./img-forside/sort.webp" alt="Sort filmplakat">
+                    <div class="film-info">
+                        <h3>SORT</h3>
+                        <div class="film-tider">
+                            <p>16:00&nbsp;&nbsp;22:00</p>
+                            <a href="#" class="billet-knap">Billetter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="norrebro-biograf">
+            <img src="./img-forside/nørrebrobio.webp" alt="Gade på Nørrebro">
+            <h2>
+                NØRREBRO<br>
+                BIOGRAF
+            </h2>
+        </section>
+
+        <section class="emma-event">
+            <img src="./img-forside/emma.webp" alt="Emma Sehested Høeg">
+            <a href="event.html" class="emma-knap">
+                Se event her
+            </a>
+            <div class="emma-tekst">
+                <h2>EMMA SEHESTED HØG</h2>
+                <p>
+                    Mød Emma til en talk om hendes<br>
+                    medvirken i filmen Faderhuset
+                </p>
+            </div>
+        </section>
+
+        <section class="gavekort">
+            <img src="./img-forside/gavekort.webp" alt="Filmplakater i Empire">
+            <div class="gavekort-tekst">
+                <h2>GAVEKORT</h2>
+                <a href="gavekort.html" class="gavekort-knap">
+                    Køb gavekort her
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Kolonne 1 -->
+        <div class="footer-nyhedsbrev">
+            <img src="./img-forside/logo-empire.png" alt="Empire logo">
+            <p>Tilmeld dig Empires nyhedsbrev</p>
+            <form>
+                <input type="email" placeholder="Din e-mail">
+            </form>
+        </div>
+
+        <!-- Kolonne 2 -->
+        <div class="footer-aabningstider">
+            <p>Åben alle dage fra 12-22.30</p>
+            <p>Tlf. (+45) 35 36 00 36</p>
+        </div>
+
+        <!-- Kolonne 3 -->
+        <div class="footer-kontakt">
+            <p>EMPIRE BIO</p>
+            <p>
+                Guldbergsgade 29 F<br>
+                2200 København N<br>
+                <a href="mailto:info@empirebio.dk">
+                    info@empirebio.dk
+                </a><br>
+                CVR-nr. 12627343
+            </p>
+        </div>
+    </footer>
     <script src="./java/index.js"></script>
 </body>
 
