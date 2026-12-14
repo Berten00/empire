@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FARVER */
+:root {
+  --navy: #09263b;
+  --pink: #ff5eaf;
+  --beige: #e3dfcd;
+  --bordeaux: #470000;
+  --hvid: #ffffff;
+}
+
+/* GENERELT */
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+p {
+  font-size: 15px;
+}
+
+.knap {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1.5px solid var(--navy);
+  color: var(--navy);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-rows: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.hero-video,
+.hero-indhold {
+  grid-area: 1 / 1;
+}
+
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-indhold {
+  z-index: 1;
+  align-self: end;
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  padding: 24px;
+  color: var(--hvid);
+}
+
+.hero-indhold .knap {
+  border-color: var(--hvid);
+  color: var(--hvid);
+}
+
+/* MENU SECTION */
+.menu-section {
+  background: var(--navy);
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+.billeder {
+  display: grid;
+  width: 55%;
+  align-items: center;
+}
+
+.lodret-tekst,
+.billed-kolonne {
+  grid-area: 1 / 1;
+}
+
+.lodret-tekst {
+  display: grid;
+  grid-auto-flow: column;
+  justify-self: start;
+  z-index: 0;
+}
+
+.lodret-tekst span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: var(--pink);
+  font-size: 32px;
+  line-height: 0.9;
+}
+
+.billed-kolonne {
+  display: grid;
+  gap: 8px;
+  width: 70%;
+  max-width: 300px;
+  justify-self: end;
+  z-index: 1;
+}
+
+.billed-kolonne img {
+  aspect-ratio: 1 / 1;
+}
+
+.menukort {
+  display: grid;
+  justify-items: end;
+}
+
+.menukort img {
+  width: 65%;
+}
+
+/* TYPISK */
+.typiske {
+  background: var(--beige);
+  color: var(--navy);
+  padding: 50px;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 15px;
+}
+
+/* LAKRIDS */
+.lakrids img {
+  height: 180px;
+}
+
+/* FACILITETER */
+.faciliteter {
+  background: var(--pink);
+  color: var(--navy);
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.faciliteter-tekst {
+  display: grid;
+  justify-items: start;
+  gap: 15px;
+}
+
+@media (min-width: 800px) {
+  /* GENERELT */
+  h1 {
+    font-size: 50px;
+  }
+  h2 {
+    font-size: 36px;
+  }
+
+  p {
+    font-size: 17px;
+  }
+
+  .knap {
+    font-size: 15px;
+    padding: 10px 24px;
+  }
+
+  /* HERO */
+  .hero {
+    height: 480px;
+  }
+  .hero-indhold {
+    gap: 18px;
+    padding: 80px;
+  }
+
+  /* MENU */
+  .menu-section {
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: start;
+    gap: 230px;
+    padding: 80px 0;
+  }
+
+  .billeder {
+    width: 100%;
+  }
+
+  .lodret-tekst span {
+    font-size: 70px;
+    line-height: 0.85;
+  }
+
+  .billed-kolonne {
+    width: 300px;
+    gap: 20px;
+    justify-self: start;
+    margin-left: 150px;
+  }
+
+  .menukort {
+    align-self: end;
+  }
+
+  .menukort img {
+    width: 450px;
+    padding-top: 150px;
+  }
+
+  /* TYPISK: tekst og luft */
+  .typiske {
+    padding: 110px;
+    gap: 20px;
+  }
+
+  .typiske h2 {
+    font-size: 64px;
+  }
+
+  /* LAKRIDS: størrelser*/
+  .lakrids img {
+    height: 380px;
+  }
+
+  /* FACILITETER */
+  .faciliteter {
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+
+  .faciliteter-tekst {
+    justify-items: end;
+    text-align: right;
+  }
+
+  /* FACILITETER: størelser og tekst */
+  .faciliteter {
+    gap: 50px;
+    padding: 80px;
+  }
+
+  .faciliteter-tekst {
+    padding-top: 30px;
+  }
+
+  .faciliteter-tekst p {
+    max-width: 28ch;
+  }
+}

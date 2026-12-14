@@ -6,12 +6,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="/styles/mutual_styles.css">
     <link rel="stylesheet" href="/styles/cafe.css">
 </head>
 
 <body>
-    <script src="./java/cafe.js"></script>
+
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="./imgs laura/Kiosk.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-indhold">
+            <h1>CAFÉ OG KIOSK</h1>
+            <p>Kaffe, popcorn, sodavand og slik</p>
+            <a href="#" class="knap">Åbent 12–22.30</a>
+        </div>
+    </section>
+
+    <section class="menu-section">
+
+        <div class="billeder">
+            <div class="lodret-tekst">
+                <span>NØRREBRO BIOGRAF</span>
+                <span>NØRREBRO BIOGRAF</span>
+                <span>NØRREBRO BIOGRAF</span>
+            </div>
+
+            <div class="billed-kolonne">
+                <img src="./imgs laura/sodavand2-kopi.webp" alt="Sodavandsautomat i Empires kiosk">
+                <img src="./imgs laura/popcorn1-kopi.webp" alt="Friske popcorn i Empire-bægre">
+            </div>
+        </div>
+
+        <div class="menukort">
+            <img src="./imgs laura/Menukort-kopi.webp" alt="Menukort">
+        </div>
+    </section>
+
+    <section class="typiske">
+        <h2>IKKE DIN TYPISKE<br>BIOGRAFKIOSK</h2>
+        <p>Selvfølgelig er der popcorn og sodavand, men der er også kaffe, øl, vin og andre lækkerier fra mindre
+            producenter </p>
+        <a href="#" class="knap">Se hvad vi ellers har</a>
+    </section>
+
+    <div class="lakrids">
+        <img src="./imgs laura/bagsværd3-kopi.webp" alt="bagsværd lakrids sort/hvid">
+    </div>
+
+
+    <section class="faciliteter">
+        <div class="faciliteter-tekst">
+            <h2>SE FACILITETER</h2>
+            <p>
+                Find et bord i loungen med din kaffe, øl eller popcorn.
+                Mød vennerne før filmen, eller bliv siddende bagefter
+                og snak om, hvad I lige har set.
+            </p>
+            <a href="#" class="knap">Kom indenfor</a>
+        </div>
+
+        <div class="faciliteter-billede">
+            <img src="./imgs laura/loungen4-kopi.webp"
+                alt="Borde og stole i Empires lounge med grønne planter ved vinduet">
+        </div>
+    </section>
+
+    <script src=" ./java/cafe.js"></script>
+
+
+    <footer>
+        <div class="footer-nyhedsbrev">
+            <h3 class="footer-logo">EMPIRE </h3>
+            <p>Tilmeld dig Empires nyhedsbrev</p>
+            <a href="#" class="knap">Din email</a>
+        </div>
+
+        <div class="footer-info">
+            <p>Åben alle dage fra 12–22.30</p>
+            <p>Tlf. (+45) 35 36 00 36</p>
+        </div>
+
+        <div class="footer-adresse">
+            <p>EMPIRE BIO</p>
+            <p>Guldbergsgade 29 F<br>2200 København N</p>
+            <p><a href="mailto:info@empirebio.dk">info@empirebio.dk</a></p>
+            <p>CVR-nr. 12627343</p>
+        </div>
+    </footer>
 </body>
 
 </html>
