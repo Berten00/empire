@@ -1,10 +1,3 @@
-const burgerMenu = document.querySelector(".burger-menu");
-const navigation = document.querySelector("header nav");
-
-burgerMenu.addEventListener("click", function () {
-  navigation.classList.toggle("aktiv");
-});
-
 const slides = document.querySelectorAll(".slide");
 const forrigePil = document.querySelector(".forrige");
 const naestePil = document.querySelector(".naeste");
