@@ -1,0 +1,531 @@
+/* FARVER OG FONTE */
+:root {
+  --color-beige: #e1decb;
+  --color-orange: #ffa043;
+  --color-pink: #ff65ae;
+  --color-dark-green: #172d28;
+  --color-dark-blue: #0c203a;
+  --color-lime: #d5f000;
+  --color-red: #b61414;
+  --color-light-blue: #a7c2d4;
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  --font-main: "Josefin Sans", sans-serif;
+  --font-button: "Oswald", sans-serif;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* GRUNDLÆGGENDE STYLING */
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-beige);
+  color: var(--color-dark-green);
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* HERO */
+.event-hero {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  background-color: var(--color-black);
+}
+
+.event-hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: relative;
+  color: var(--color-white);
+  padding: 24px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  max-width: 280px;
+  line-height: 1.3;
+}
+
+/* EVENTSEKTIONER */
+.event-section {
+  padding: 32px 0;
+}
+
+.event-section h2 {
+  text-transform: uppercase;
+  margin: 0 16px 16px;
+}
+
+.previous-events {
+  background-color: var(--color-orange);
+}
+
+/* CAROUSEL */
+
+.event-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 16px;
+  padding: 8px 16px 24px;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+/* CAROUSEL NAVIGATION */
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--color-black);
+  border-radius: 50%;
+  background-color: transparent;
+}
+
+.dot.active {
+  background-color: var(--color-black);
+}
+
+.carousel-prev,
+.carousel-next {
+  display: none;
+}
+
+.upcoming-events .carousel-next {
+  color: var(--color-beige);
+}
+
+.previous-events .carousel-next {
+  color: var(--color-orange);
+}
+
+/* EVENTKORT */
+.event-card {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+  border: none;
+  text-align: left;
+}
+
+.card-content {
+  display: block;
+  padding: 12px;
+}
+
+.card-content .card-title {
+  display: block;
+  font-weight: bold;
+  font-size: 20px;
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.card-content .card-description {
+  display: block;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.card-content .event-date {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+/* KORTFARVER */
+.event-card,
+.event-popover {
+  background-color: var(--event-color);
+  color: var(--color-black);
+}
+
+.card-orange {
+  --event-color: var(--color-orange);
+}
+
+.card-lime {
+  --event-color: var(--color-lime);
+}
+
+.card-blue {
+  --event-color: var(--color-light-blue);
+}
+
+.card-pink {
+  --event-color: var(--color-pink);
+}
+
+.card-red {
+  --event-color: var(--color-red);
+  color: var(--color-white);
+}
+
+/* BILLEDER */
+.event-card img,
+.create-event-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* SKAB DIT EGET EVENT */
+.create-event {
+  background-color: var(--color-pink);
+  padding: 48px 24px;
+}
+
+.create-event-card {
+  display: grid;
+  background-color: var(--color-dark-blue);
+  color: var(--color-pink);
+}
+
+.create-event-card h2 {
+  font-size: 40px;
+  text-transform: uppercase;
+  line-height: 1.1;
+  padding: 24px;
+}
+
+.create-event-text {
+  margin: 0 24px;
+  padding: 24px 0;
+  border-top: 1px solid currentColor;
+}
+
+.create-event-text p {
+  line-height: 1.4;
+}
+
+/* EVENT POPOVER */
+.event-popover {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(90%, 650px);
+  max-height: 90dvh;
+  overflow-y: auto;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+}
+
+.event-popover::backdrop {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+/* POPOVER BILLEDE */
+.popover-image {
+  width: 100%;
+  aspect-ratio: 2.8 / 1;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Billeder med fokus på toppen */
+:is(#dune-popover, #fleabag-popover, #talent-popover, #filmklub-popover, #shortfilm-popover, #emily-popover, #gaze-popover, #generation-popover) .popover-image,
+#babybio-card img {
+  object-position: center top;
+}
+
+/* LUK-KNAP */
+.popover-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--color-black);
+  color: var(--color-beige);
+  font-size: 26px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  padding-bottom: 4px;
+}
+
+/* POPOVER INDHOLD */
+.popover-content {
+  padding-top: 16px;
+}
+
+.popover-content .event-date {
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.popover-content h2 {
+  font-size: 28px;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.popover-description {
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+/* PRAKTISK INFORMATION */
+.popover-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid;
+  padding: 16px 8px;
+  font-size: 12px;
+}
+
+.popover-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.popover-info img {
+  width: 18px;
+  height: 18px;
+}
+
+.card-red .popover-info img {
+  filter: invert(1);
+}
+
+/* KØB BILLET */
+.ticket-button {
+  display: block;
+  background-color: var(--event-color);
+  color: inherit;
+  font: 500 20px var(--font-button);
+  text-transform: uppercase;
+  text-align: center;
+  padding: 12px;
+  border-radius: 4px;
+  border: 2px solid;
+  transition: background-color 0.3s ease;
+}
+
+.ticket-button:hover {
+  background-color: color-mix(in srgb, var(--event-color) 80%, white);
+}
+
+/* INTERAKTIONER OG ANIMATIONER */
+.event-card,
+.create-event-card {
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+:is(.event-card, .create-event-card) img {
+  transition: transform 0.3s;
+}
+
+:is(.event-card, .create-event-card):active {
+  transform: scale(0.98);
+}
+
+:is(.event-card, .create-event-card):focus-visible {
+  outline: 2px solid;
+  outline-offset: -2px;
+}
+
+/* HOVER */
+@media (hover: hover) {
+  :is(.event-card, .create-event-card):hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.65);
+  }
+
+  :is(.event-card, .create-event-card):hover img {
+    transform: scale(1.05);
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+  /* HERO */
+  .event-hero {
+    min-height: 450px;
+  }
+
+  .hero-content {
+    padding: 0 9%;
+  }
+
+  .hero-content h1 {
+    font-size: 80px;
+  }
+
+  .hero-content p {
+    font-size: 24px;
+    max-width: 450px;
+  }
+
+  /* EVENTSEKTIONER */
+  .event-section {
+    padding: 48px 32px;
+  }
+
+  .event-section h2 {
+    font-size: 36px;
+    margin: 0 0 20px;
+  }
+
+  /* CAROUSEL */
+  .event-carousel {
+    position: relative;
+    padding-right: 48px;
+  }
+
+  .event-track {
+    gap: 32px;
+    padding: 8px 0 24px;
+    scroll-padding-inline: 0;
+  }
+
+  .carousel-controls {
+    margin-top: 24px;
+  }
+
+  .carousel-next {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 45%;
+    width: 38px;
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--color-black);
+    font-size: 28px;
+  }
+
+  .dot {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* EVENTKORT */
+  .event-card {
+    flex: 0 0 calc((100% - 64px) / 3);
+  }
+
+  /* SKAB DIT EGET EVENT */
+  .create-event {
+    padding: 48px 32px 80px;
+  }
+
+  .create-event-card {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    height: 240px;
+  }
+
+  .create-event-card h2 {
+    font-size: 48px;
+    padding: 32px;
+  }
+
+  .create-event-text {
+    margin: 0;
+    padding: 24px 40px;
+    border-top: none;
+    border-left: 1px solid;
+  }
+
+  .create-event-text p {
+    font-size: 16px;
+  }
+
+  .create-event-image {
+    height: 100%;
+    min-height: 0;
+    clip-path: polygon(25% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .create-event-image img {
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  /* POPOVER */
+  .event-popover {
+    padding: 20px;
+  }
+
+  .popover-content h2 {
+    font-size: 40px;
+  }
+
+  .popover-content .event-date,
+  .popover-info {
+    font-size: 16px;
+  }
+
+  .popover-info img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .popover-close {
+    width: 40px;
+    font-size: 32px;
+  }
+
+  .ticket-button {
+    font-size: 24px;
+  }
+}
