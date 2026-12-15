@@ -169,6 +169,56 @@ p {
   justify-items: start;
   gap: 15px;
 }
+/* HOVER: knapper og menukort */
+.knap,
+.menukort img {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s,
+    background-color 0.3s,
+    color 0.3s;
+}
+
+/* når man trykker (virker også på mobil) */
+.knap:active {
+  transform: scale(0.98);
+}
+
+.typiske .knap:active {
+  background-color: var(--pink);
+}
+
+.faciliteter .knap:active {
+  background-color: var(--navy);
+  color: var(--pink);
+}
+
+.knap:focus-visible {
+  outline: 2px solid;
+  outline-offset: 3px;
+}
+
+/* når man holder musen over (kun computer) */
+@media (hover: hover) {
+  .knap:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .menukort img:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.65);
+  }
+
+  .typiske .knap:hover {
+    background-color: var(--pink);
+  }
+
+  .faciliteter .knap:hover {
+    background-color: var(--navy);
+    color: var(--pink);
+  }
+}
 
 @media (min-width: 800px) {
   /* GENERELT */
@@ -228,7 +278,7 @@ p {
 
   .menukort img {
     width: 450px;
-    padding-top: 150px;
+    margin-top: 150px;
   }
 
   /* TYPISK: tekst og luft */
