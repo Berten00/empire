@@ -13,6 +13,61 @@ body {
    HERO SEKTION
 ========================= */
 
+/* HERO ANIMATION */
+
+.slide-tekst h1 {
+  opacity: 0;
+  transform: translateY(-60px);
+}
+
+.slide-tekst p,
+.slide-tekst .hero-knap {
+  opacity: 0;
+  transform: translateY(60px);
+}
+
+/* Når slidet bliver aktivt */
+
+.slide.active .slide-tekst h1 {
+  animation: tekstNed 0.8s ease forwards;
+}
+
+.slide.active .slide-tekst p {
+  animation: tekstOp 0.8s ease 0.2s forwards;
+}
+
+.slide.active .slide-tekst .hero-knap {
+  animation: tekstOp 0.8s ease 0.35s forwards;
+}
+
+/* Animation fra toppen */
+
+@keyframes tekstNed {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation fra bunden */
+
+@keyframes tekstOp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .hero {
   position: relative;
   height: 245px;
@@ -27,11 +82,13 @@ body {
   inset: 0;
   opacity: 0;
   transition: opacity 1s ease;
+  pointer-events: none;
 }
 
 .slide.active {
   opacity: 1;
   z-index: 1;
+  pointer-events: auto;
 }
 
 /* HERO BILLEDER */
@@ -50,6 +107,7 @@ body {
   position: absolute;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.35);
+  pointer-events: none;
 }
 
 /* HERO TEKST */
@@ -104,6 +162,16 @@ h1 {
     font-size: 20px;
     padding: 11px 20px;
   }
+}
+.hero-knap {
+  transition: all 0.3s ease;
+}
+
+.hero-knap:hover {
+  background-color: #09263b;
+  color: white;
+  cursor: pointer;
+  transform: translateY(-4px);
 }
 
 .hero {
@@ -210,11 +278,19 @@ h1 {
   text-decoration: none;
   font-size: 11px;
   white-space: nowrap;
+  transition: all 0.3s ease;
   @media (width > 600px) {
     font-size: 15px;
     padding: 12px 45px;
     border: 2px solid #ff6bad;
   }
+}
+
+.kalender-knap:hover {
+  background-color: #ff6bad;
+  color: #470000;
+  cursor: pointer;
+  transform: translateY(-4px);
 }
 
 /* Filmkort */
@@ -296,12 +372,20 @@ h1 {
   text-decoration: none;
   font-size: 10px;
   white-space: nowrap;
+  transition: all 0.3s ease;
   @media (width > 600px) {
     font-size: 15px;
     padding: 8px 30px;
     border: 2px solid #470000;
     font-weight: 600;
   }
+}
+
+.billet-knap:hover {
+  background-color: #470000;
+  color: #ff6bad;
+  cursor: pointer;
+  transform: translateY(-4px);
 }
 
 /* Skjul tredje film på mobil */
@@ -407,6 +491,7 @@ h1 {
   text-decoration: none;
   font-family: "Josefin Sans", sans-serif;
   font-size: 15px;
+  transition: all 0.3s ease;
   @media (width > 600px) {
     bottom: 22vh;
     left: 2%;
@@ -415,6 +500,13 @@ h1 {
     border: 2px solid #d3ed4f;
     font-size: 20px;
   }
+}
+
+.emma-knap:hover {
+  background-color: #470000;
+  color: #d3ed4f;
+  cursor: pointer;
+  transform: translateY(-4px);
 }
 
 /* Grøn tekstboks */
@@ -520,10 +612,18 @@ h1 {
   padding: 8px 18px;
   text-decoration: none;
   font-family: "Josefin Sans", sans-serif;
+  transition: all 0.3s ease;
   font-size: 14px;
   @media (width > 600px) {
     font-size: 20px;
     padding: 14px 22px;
     border: 2px solid #ff9b43;
   }
+}
+
+.gavekort-knap:hover {
+  background-color: #470000;
+  color: #ff9b43;
+  cursor: pointer;
+  transform: translateY(-4px);
 }
