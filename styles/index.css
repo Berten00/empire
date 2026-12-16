@@ -26,8 +26,6 @@ body {
   transform: translateY(60px);
 }
 
-/* Når slidet bliver aktivt */
-
 .slide.active .slide-tekst h1 {
   animation: tekstNed 0.8s ease forwards;
 }
@@ -40,8 +38,6 @@ body {
   animation: tekstOp 0.8s ease 0.35s forwards;
 }
 
-/* Animation fra toppen */
-
 @keyframes tekstNed {
   from {
     opacity: 0;
@@ -53,8 +49,6 @@ body {
     transform: translateY(0);
   }
 }
-
-/* Animation fra bunden */
 
 @keyframes tekstOp {
   from {
@@ -485,7 +479,7 @@ h1 {
   bottom: 13vh;
   left: 5%;
   z-index: 2;
-  color: #b6db00;
+  color: #d3ed4f;
   border: 1px solid #d3ed4f;
   padding: 10px 20px;
   text-decoration: none;
@@ -497,8 +491,9 @@ h1 {
     left: 2%;
     font-size: 17px;
     padding: 15px 45px;
-    border: 2px solid #d3ed4f;
+    border: 2px solid #470000;
     font-size: 20px;
+    color: #470000;
   }
 }
 
