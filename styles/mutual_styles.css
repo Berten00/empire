@@ -34,18 +34,28 @@ header::after {
   }
 }
 
-/* fade: mørk i toppen, lys i bunden – forsvinder når man scroller */
+/* fade: mørk i toppen, meget blød overgang i bunden – forsvinder når man scroller */
 header::before {
-  background: linear-gradient(rgba(0, 0, 0, 0.85), transparent);
+  height: 100px;
+  background: linear-gradient(rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.75) 20%, rgba(0, 0, 0, 0.55) 40%, rgba(0, 0, 0, 0.35) 60%, rgba(0, 0, 0, 0.15) 80%, rgba(0, 0, 0, 0) 100%);
   animation-name: fade-ud;
+
+  @media (width > 600px) {
+    height: 180px;
+  }
 }
 
 /* glas: kommer frem når man scroller */
 header::after {
+  height: 60px;
   background: rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(12px);
   opacity: 0;
   animation-name: fade-ind;
+
+  @media (width > 600px) {
+    height: 75px;
+  }
 }
 
 @keyframes fade-ud {
